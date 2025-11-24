@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNIC/Genrater</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Premium Gold Form</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <div class="card" role="main" aria-labelledby="formTitle">
+    <header>
+      <div class="title">
+        <div class="logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2l7 3v5c0 5-3.5 9.6-7 12-3.5-2.4-7-7-7-12V5l7-3z" fill="white" opacity=".18"/>
+            <path d="M12 6.5l1.3 2.6 2.9.4-2.1 2 0.5 2.8L12 14.2 9.4 14.3l0.5-2.8L7.8 9.5l2.9-.4L12 6.5z" fill="#fff" opacity=".95"/>
+          </svg>
+        </div>
+        <div>
+          <h1 id="formTitle">Premium Registration</h1>
+          <p class="sub">Secure · Premium · Gold accent</p>
+        </div>
+      </div>
+
+      <div class="toggle" title="Toggle theme">
+        <div style="font-size:12px;color:var(--muted)">Theme</div>
+        <div class="switch" id="themeSwitch" role="button" aria-pressed="false" tabindex="0">
+          <div class="knob"></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="form" id="formArea" aria-live="polite">
+      <div>
+        <label class="field" for="name">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12z" fill="currentColor" opacity="0.9"/>
+            <path d="M3 21c0-4 4.5-6 9-6s9 2 9 6" stroke="currentColor" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <input id="name" type="text" placeholder="Full name" aria-describedby="nameError" />
+        </label>
+        <b id="nameError" class="error" aria-live="polite"></b>
+      </div>
+
+      <div>
+        <label class="field" for="email">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 6.5l9 6 9-6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          </svg>
+          <input id="email" type="email" placeholder="Email address" aria-describedby="emailError" />
+        </label>
+        <b id="emailError" class="error" aria-live="polite"></b>
+      </div>
+
+      <div>
+        <label class="field" for="age">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2v6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="12" cy="14" r="8" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          </svg>
+          <input id="age" type="number" min="0" placeholder="Age" aria-describedby="ageError" />
+        </label>
+        <b id="ageError" class="error" aria-live="polite"></b>
+      </div>
+
+      <div>
+        <label class="field" for="password">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3.5" y="10.5" width="17" height="9" rx="2" stroke="currentColor" stroke-width="1.2" fill="none"/>
+            <path d="M8 10.5V8a4 4 0 1 1 8 0v2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <input id="password" type="password" placeholder="Password (min 8 chars)" aria-describedby="passwordError" />
+        </label>
+        <b id="passwordError" class="error" aria-live="polite"></b>
+      </div>
+
+      <div>
+        <label class="field" for="contocton">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M22 16.9v2a2 2 0 0 1-2 2 19 19 0 0 1-8.9-2.6 19 19 0 0 1-6-6A19 19 0 0 1 4 4.9 2 2 0 0 1 6 3h2a2 2 0 0 1 2 1.7c.1.8.4 1.6.8 2.3a2 2 0 0 1-.5 2.2L9.6 11.8a16 16 0 0 0 6.6 6.6l1.7-1.7a2 2 0 0 1 2.2-.5c.7.4 1.5.7 2.3.8A2 2 0 0 1 22 16.9z" fill="currentColor" opacity=".9"/>
+          </svg>
+          <input id="contocton" type="tel" inputmode="tel" placeholder="Contact number" aria-describedby="contactError" />
+        </label>
+        <b id="contactError" class="error" aria-live="polite"></b>
+      </div>
+
+      <div class="cnic-row">
+        <div class="cnic" id="cnic">fill data or generate cnic</div>
+        <button class="btn primary" id="generateBtn" type="button" aria-label="Generate CNIC">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="opacity:.95">
+            <path d="M12 2v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M6 12h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M4 20h16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          Generate
+        </button>
+      </div>
+      <div class="hint">CNIC will be 13 digits formatted as <strong>12345-1234567-1</strong></div>
+
+      <div class="row" style="margin-top:12px;">
+        <button class="btn" id="submitBtn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <path d="M3 12h18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M12 3v18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          Submit
+        </button>
+
+        <button class="btn" id="resetBtn" type="button" title="Reset form">
+          Reset
+        </button>
+      </div>
+
+      <div class="foot">Secure form • Premium Gold Theme</div>
+    </div>
+  </div>
+
+
+<script src="./assets/js/app.js"></script>
+</body>
+</html>
